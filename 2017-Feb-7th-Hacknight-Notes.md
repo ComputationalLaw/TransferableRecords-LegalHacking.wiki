@@ -39,6 +39,9 @@
 
 ## Good Resources
 
+### WORM Out, Blockchain In: The CFTC Proposes to Modernize Recordkeeping Requirements By John Servidio & Bo Harvey on January 18, 2017
+* http://www.derivationslaw.com/2017/01/worm-blockchain-cftc-proposes-modernize-recordkeeping-requirements/
+
 ### RECENT ELECTRONIC WAREHOUSE RECEIPTS DEVELOPMENTS IN MEXICO by Adalberto Elias
 * http://arizonajournal.org/wp-content/uploads/2016/04/16_Elias_199.pdf
 
