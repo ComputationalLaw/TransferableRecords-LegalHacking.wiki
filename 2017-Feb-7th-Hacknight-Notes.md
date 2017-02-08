@@ -8,6 +8,7 @@
 
 * User Stories for each key role
 * Deeper dive for "what constitute identity"
+* Take a bag of cofee
 
 # Links and Relevant Resources
 
