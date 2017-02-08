@@ -37,6 +37,13 @@
 
 (6) any amendment of the authoritative copy is readily identifiable as authorized or unauthorized.
 
+## Other Good Resources
+
+### 12. A Case for Establishing a Warehouse Receipt Transactions Registry
+* http://www.ncml.com/pdf/warehousing/a-case-for-establishing-a-warehouse-receipt-transactions.pdf
+
+### NECESSARY CONDITIONS FOR AN EFFECTIVE WAREHOUSE RECEIPTS ACTIVITY 
+* http://eastagri.org/publications/pub_docs/QED_WHR_EN.pdf
 
 ### ALSO SEE: ISO 15489-1:2016 
 Information and documentation -- Records management -- Part 1: Concepts and principles
