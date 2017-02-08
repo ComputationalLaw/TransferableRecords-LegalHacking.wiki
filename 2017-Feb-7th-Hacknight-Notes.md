@@ -37,7 +37,10 @@
 
 (6) any amendment of the authoritative copy is readily identifiable as authorized or unauthorized.
 
-## Other Good Resources
+## Good Resources
+
+### RECENT ELECTRONIC WAREHOUSE RECEIPTS DEVELOPMENTS IN MEXICO by Adalberto Elias
+* http://arizonajournal.org/wp-content/uploads/2016/04/16_Elias_199.pdf
 
 ### 12. A Case for Establishing a Warehouse Receipt Transactions Registry
 * http://www.ncml.com/pdf/warehousing/a-case-for-establishing-a-warehouse-receipt-transactions.pdf
