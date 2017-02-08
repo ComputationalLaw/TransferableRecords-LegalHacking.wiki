@@ -54,3 +54,43 @@
 ### ALSO SEE: ISO 15489-1:2016 
 Information and documentation -- Records management -- Part 1: Concepts and principles
 * http://www.iso.org/iso/catalogue_detail.htm?csnumber=62542
+
+
+# SYSTEM REQUIREMENTS from applicable law
+
+System must evidences the transfer of interests in the electronic document
+
+That system must reliably establish that person as the person to which the electronic document was issued or transferred.
+
+## How to Show Control
+
+Person has control of an electronic document of title, if the document is 
+
+* created, 
+* stored, and 
+* assigned 
+
+in such a manner that:
+
+### (1) a single authoritative copy of the document exists which is 
+* unique, 
+* identifiable, and, except as otherwise provided in paragraphs (4), (5), and 
+* (6), unalterable;
+
+### the authoritative copy identifies the person asserting control as:
+
+* the person to which the document was issued; or
+
+* if the authoritative copy indicates that the document has been transferred, the person to which the document was most recently transferred;
+
+---
+
+## Properties of the Electronic Receipt
+
+* the authoritative copy is communicated to and **maintained by the person asserting control or its designated custodian**;
+
+* copies or **amendments** that add or change an identified assignee of the authoritative copy can be made **only with the consent of the person asserting control**
+
+* each copy of the authoritative copy and any copy of a copy is **readily identifiable as a copy that is not the authoritative copy**
+
+* any **amendment** of the authoritative copy is **readily identifiable as authorized or unauthorized**
