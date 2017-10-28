@@ -153,3 +153,11 @@ Meanwhile, as citizens all over Mexico and Latin America use various software pa
 [4] 0% interest rate chosen for simplicity.
 
 [5] It is common for banks to sell these asset-backed securities to other investors and companies.
+
+
+-------
+
+# Update
+
+**The new UNCITRAL Model Rules on Transferable Records** has been released!  Check out:
+* [http://www.uncitral.org/pdf/english/texts/electcom/MLETR_ebook.pdf](http://www.uncitral.org/pdf/english/texts/electcom/MLETR_ebook.pdf)
